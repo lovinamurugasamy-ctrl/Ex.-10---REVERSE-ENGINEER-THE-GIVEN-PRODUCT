@@ -1,6 +1,6 @@
 # Ex. 4  - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 26019116 
+### DATE: 02.12.2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
